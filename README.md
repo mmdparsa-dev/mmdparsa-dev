@@ -40,6 +40,5 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=mmdparsa-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mmdparsa-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
 </div>
 </div>
